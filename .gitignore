@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+results/logs/*.jsonl
+results/csv/*
+results/plots/*
+*.pyc

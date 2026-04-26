@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: SAHGM
+message: "If you use this repository, please cite the associated paper."
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Ruidong
+  - family-names: Li
+    given-names: Chunlin
+repository-code: "https://github.com/Ryan-ZRD/SAHGM"

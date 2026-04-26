@@ -1,0 +1,35 @@
+seed: 42
+rounds: 100
+local_epochs: 5
+batch_size: 2
+learning_rate: 1.0e-5
+temperature: 6.0
+alpha_kd: 0.7
+lambda_h: 1.0
+lambda_a: 0.5
+lambda_anc: 0.1
+gamma_sa: 0.3
+alpha_m: 0.2
+beta_m: 0.5
+gamma_m: 0.3
+anchor_momentum: 0.9
+num_anchors: 16
+shared_layers: 16
+lora_rank: 8
+adam_beta1: 0.9
+adam_beta2: 0.95
+adam_epsilon: 1.0e-8
+cloud_layers: 32
+vehicle_profiles:
+  low: 16
+  medium: 21
+  high: 25
+task_names:
+  - rte
+  - cqa
+  - mnli
+  - sst2
+  - sni
+  - dialogsum
+  - samsum
+output_dir: results

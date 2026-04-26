@@ -1,0 +1,9 @@
+experiment_name: hardware_lab_profile
+backend: auto
+vehicle_profiles:
+  low: 16
+  medium: 21
+  high: 25
+cloud_layers: 32
+shared_layers: 16
+num_anchors: 16

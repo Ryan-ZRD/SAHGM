@@ -1,0 +1,16 @@
+experiment_name: paper_main_profile
+backend: auto
+rounds: 100
+local_epochs: 5
+learning_rate: 1.0e-5
+temperature: 6.0
+alpha_kd: 0.7
+lambda_h: 1.0
+lambda_a: 0.5
+lambda_anc: 0.1
+gamma_sa: 0.3
+alpha_m: 0.2
+beta_m: 0.5
+gamma_m: 0.3
+anchor_momentum: 0.9
+lora_rank: 8
